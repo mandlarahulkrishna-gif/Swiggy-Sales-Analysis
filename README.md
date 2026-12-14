@@ -3,7 +3,7 @@
 This project focuses on analysing Swiggy sales data to understand sales performance, customer behaviour, restaurant performance and regional sales distribution.
 The dashboard provides an overview of important business metrics through interactive visualisations and charts.
 ## Dashboard Preview
-![Swiggy Sales Dashboard](Dashboard Screenshot.png)
+![Swiggy Sales Dashboard](Dashboard%20Screenshot.png)
 ## Key Performance Indicators (KPIs)
 - Total Sales: 5,30,12,506
 - Total Orders: 1,97,430
