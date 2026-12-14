@@ -5,6 +5,7 @@ The dashboard provides an overview of important business metrics through interac
 ## Dashboard Preview
 ![Swiggy Sales Dashboard](Dashboard Screenshot.png)
 ## Key Performance Indicators (KPIs)
+- Total Sales: 5,30,12,506
 - Total Orders: 1,97,430
 - Average Order Value: ₹268.51
 - Average Rating: 4.34
@@ -19,9 +20,11 @@ The dashboard provides an overview of important business metrics through interac
 7. Veg and Non-Veg Sales Analysis
 ## Tools & Technologies
 - Microsoft Excel
+- Pivot Tables
+- Data Cleaning
 - Data Analysis
 - Data Visualisation
-- Charts and Dashboard Design
+- Excel Charts and Dashboard Design
 ## Business Insights
 - Analysed monthly and daily sales trends.
 - Compared sales performance across regions.
